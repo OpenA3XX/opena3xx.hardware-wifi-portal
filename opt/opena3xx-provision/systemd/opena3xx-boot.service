@@ -1,0 +1,11 @@
+[Unit]
+Description=OpenA3XX Boot WiFi Manager
+After=multi-user.target
+
+[Service]
+Type=idle
+ExecStart=/opt/opena3xx-provision/scripts/boot_selector.sh
+Restart=no
+
+[Install]
+WantedBy=multi-user.target

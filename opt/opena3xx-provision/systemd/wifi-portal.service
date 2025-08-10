@@ -1,0 +1,12 @@
+[Unit]
+Description=OpenA3XX WiFi Portal
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/opena3xx-provision/wifi_portal.py
+Restart=on-failure
+User=root
+
+[Install]
+WantedBy=multi-user.target
